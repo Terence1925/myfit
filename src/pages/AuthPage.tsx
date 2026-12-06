@@ -244,7 +244,7 @@ export default function AuthPage() {
 
   if (checkEmail) {
     return (
-      <div className="flex min-h-screen items-center justify-center px-4">
+      <div className="flex min-h-[calc(100dvh-10rem-env(safe-area-inset-top)-env(safe-area-inset-bottom))] items-center justify-center px-4 pt-safe">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
@@ -309,7 +309,7 @@ export default function AuthPage() {
 
   if (resetSent) {
     return (
-      <div className="flex min-h-screen items-center justify-center px-4">
+      <div className="flex min-h-[calc(100dvh-10rem-env(safe-area-inset-top)-env(safe-area-inset-bottom))] items-center justify-center px-4 pt-safe">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
@@ -415,7 +415,7 @@ export default function AuthPage() {
 
   if (mode === 'link') {
     return (
-      <div className="flex min-h-screen items-center justify-center px-4">
+      <div className="flex min-h-[calc(100dvh-10rem-env(safe-area-inset-top)-env(safe-area-inset-bottom))] items-center justify-center px-4 pt-safe">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
@@ -509,7 +509,7 @@ export default function AuthPage() {
 
   if (mode === 'forgot') {
     return (
-      <div className="flex min-h-screen items-center justify-center px-4">
+      <div className="flex min-h-[calc(100dvh-10rem-env(safe-area-inset-top)-env(safe-area-inset-bottom))] items-center justify-center px-4 pt-safe">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
@@ -575,7 +575,7 @@ export default function AuthPage() {
   }
 
   return (
-    <div className="relative flex min-h-screen items-center justify-center px-4">
+    <div className="relative flex min-h-[calc(100dvh-10rem-env(safe-area-inset-top)-env(safe-area-inset-bottom))] items-center justify-center px-4 pt-safe">
       <ThemeToggle className="absolute right-4 top-safe" />
       <motion.div
         initial={{ opacity: 0, y: 24 }}
@@ -583,8 +583,8 @@ export default function AuthPage() {
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
         className="w-full max-w-md"
       >
-        <div className="mb-8 flex flex-col items-center text-center">
-          <Logo className="mb-5 h-14 w-14 rounded-2xl" />
+        <div className="mb-5 flex flex-col items-center text-center">
+          <Logo className="mb-4 h-14 w-14 rounded-2xl" />
           <h1 className="font-display text-3xl tracking-wide text-foreground">
             {mode === 'signup' ? 'Create your account' : 'Welcome back'}
           </h1>
